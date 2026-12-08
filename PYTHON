@@ -1,5 +1,17 @@
+# Environment variables
+.env
+.env.*
 
-Mini E-Commerce Backend
-Server Port: 5000
-MongoDB connected successfully!
-Database: mini_ecommerce
+# Node.js dependencies
+node_modules/
+
+# Python environment
+venv/
+__pycache__/
+*.pyc
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
