@@ -1,4 +1,4 @@
-# Environment Variables
+# Environment variables
 .env
 .env.*
 !.env.example
@@ -14,36 +14,30 @@ venv/
 env/
 __pycache__/
 *.pyc
-*.pyo
 
-# Build Files
+# Build files
 dist/
 build/
-.next/
-out/
 
 # IDE
 .vscode/
 .idea/
 
-# Operating System
+# System files
 .DS_Store
 Thumbs.db
-desktop.ini
 
 # Logs
-logs/
 *.log
 
 # Testing
 coverage/
 
-# Temporary Files
+# Temporary files
 *.tmp
-*.temp
 *.bak
 
-# Secrets and Credentials
+# Secrets
 *.pem
 *.key
 secrets.json
